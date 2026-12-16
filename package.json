@@ -1,0 +1,6 @@
+{
+  "name": "nako",
+  "private": true,
+  "type": "module",
+  "description": "NakoLive digital transport network, phase one."
+}

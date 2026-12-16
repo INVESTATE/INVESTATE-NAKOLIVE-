@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NakoLive Botswana | Find Taxis, Kombis &amp; Buses Near You</title>
+  <meta name="description" content="Use NakoLive to find approved taxis, kombis and buses near you in Botswana, explore transport routes and see available drivers on the map.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0b4fc5">
+  <link rel="canonical" href="https://nakolive.co.bw/">
+  <link rel="icon" href="./assets/icons/favicon.png" sizes="96x96" type="image/png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png?v=10" sizes="180x180">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="NakoLive">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NakoLive">
+  <meta property="og:locale" content="en_BW">
+  <meta property="og:url" content="https://nakolive.co.bw/">
+  <meta property="og:title" content="NakoLive Botswana | Know what transport is coming">
+  <meta property="og:description" content="Find approved taxis, kombis and buses near you across Botswana with NakoLive.">
+  <meta property="og:image" content="https://nakolive.co.bw/assets/images/nakolive-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NakoLive clock, taxi, kombi and bus logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NakoLive Botswana Transport Network">
+  <meta name="twitter:description" content="Find approved taxis, kombis and buses near you across Botswana.">
+  <meta name="twitter:image" content="https://nakolive.co.bw/assets/images/nakolive-social.png">
+  <link rel="stylesheet" href="./assets/css/landing.css?v=16">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://zkykcxyqgaunpviwmxov.supabase.co wss://zkykcxyqgaunpviwmxov.supabase.co; worker-src 'self' blob:; manifest-src 'self'; base-uri 'self'; form-action 'self'">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://nakolive.co.bw/#website",
+        "url": "https://nakolive.co.bw/",
+        "name": "NakoLive",
+        "alternateName": ["Nako", "Nako Live"],
+        "description": "Botswana digital transport network for finding taxis, kombis and buses.",
+        "inLanguage": ["en", "tn"]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://nakolive.co.bw/#organization",
+        "name": "NakoLive",
+        "url": "https://nakolive.co.bw/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://nakolive.co.bw/assets/icons/nako-logo.png",
+          "width": 640,
+          "height": 484
+        },
+        "email": "Info@investate.co.bw",
+        "telephone": "+26774043040",
+        "areaServed": { "@type": "Country", "name": "Botswana" }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://nakolive.co.bw/#app",
+        "name": "NakoLive",
+        "url": "https://nakolive.co.bw/app/",
+        "applicationCategory": "TravelApplication",
+        "operatingSystem": "Android, iOS, Web",
+        "description": "Find approved taxis, kombis and buses near you and view available drivers on a map.",
+        "isAccessibleForFree": true,
+        "areaServed": { "@type": "Country", "name": "Botswana" },
+        "publisher": { "@id": "https://nakolive.co.bw/#organization" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="landing">
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <header class="shell topbar">
+        <a class="brand-lockup" href="./">
+          <img src="./assets/icons/nako-logo.png?v=10" width="64" height="48" alt="">
+          <span class="brand-copy">
+            <strong>NakoLive</strong>
+            <span data-i18n="brandSub">Transport network</span>
+          </span>
+        </a>
+        <button class="lang-toggle" id="lang-toggle" type="button">Setswana</button>
+      </header>
+      <div class="shell hero-body">
+        <div class="hero-layout">
+          <div class="hero-mark-wrap reveal">
+            <img class="hero-mark" src="./assets/icons/nako-logo.png?v=10" width="420" height="318" alt="NakoLive transport network logo with a taxi, kombi and bus">
+          </div>
+          <div class="hero-copy">
+            <p class="early-access reveal">EARLY ACCESS · Some features are still being tested and improved</p>
+            <p class="eyebrow reveal" data-i18n="eyebrow">Not ride-hailing</p>
+            <h1 class="reveal" data-i18n="heroTitle" data-i18n-html="title">Know what’s <em>coming</em>.</h1>
+            <p class="reveal" data-i18n="heroLead">Botswana’s ranks, on your phone. Spot a corridor near you, then catch a taxi, kombi, or coach the way people already do.</p>
+            <div class="cta-row reveal">
+              <button class="cta" id="install-button" type="button" data-i18n="downloadApp">Download the app</button>
+              <p class="device-note" id="desktop-install-note" hidden data-i18n="desktopNote">Use your phone or tablet to download NakoLive. Drivers should also use a phone to register and share location.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band sky" id="how">
+      <div class="shell">
+        <p class="band-kicker reveal" data-i18n="phaseOne">Phase one</p>
+        <h2 class="reveal" data-i18n="howTitle">Open the app. Pick a ride. Stand at the right rank.</h2>
+        <p class="lead reveal" data-i18n="howLead">This website explains the network. Searching routes happens in the phone app, so it still works when the signal drops.</p>
+        <div class="promise-grid">
+          <article class="promise reveal">
+            <div class="icon-chip" aria-hidden="true">1</div>
+            <strong data-i18n="promise1Title">Taxi, kombi, or coach</strong>
+            <p data-i18n="promise1Body">Start with the ride you want. In Gaborone you can narrow it to CBD, Broadhurst, Mogoditshane, Game City, and the rest.</p>
+          </article>
+          <article class="promise reveal">
+            <div class="icon-chip" aria-hidden="true">2</div>
+            <strong data-i18n="promise2Title">Your spot on the map</strong>
+            <p data-i18n="promise2Body">Turn location on, pin the street, or type a place people actually say out loud: Riverwalk, Block 8, Station.</p>
+          </article>
+          <article class="promise reveal">
+            <div class="icon-chip" aria-hidden="true">3</div>
+            <strong data-i18n="promise3Title">A route, not a lecture</strong>
+            <p data-i18n="promise3Body">NakoLive points to a nearby corridor. Keep it, or ignore it and choose another. You’re still the one boarding.</p>
+          </article>
+        </div>
+        <div class="truth reveal">
+          <p data-i18n="truth">Only approved drivers who turn location on appear on the map. Positions update with a short delay to reduce data use.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band demo-band" id="tour">
+      <div class="shell demo-shell">
+        <div class="demo-copy reveal">
+          <p class="band-kicker" data-i18n="demoKicker">See it in motion</p>
+          <h2 data-i18n="demoTitle">Watch how NakoLive works.</h2>
+          <p class="lead" data-i18n="demoLead">A short walkthrough of the phone app — pick a ride, set your place, then see what’s nearby on the map.</p>
+          <ol class="demo-steps" id="demo-steps" aria-label="App walkthrough steps">
+            <li class="is-active" data-step="0">
+              <strong data-i18n="demoStep1Title">1. Pick transport</strong>
+              <span data-i18n="demoStep1Body">Taxi, kombi, or bus — each card shows the real vehicle art.</span>
+            </li>
+            <li data-step="1">
+              <strong data-i18n="demoStep2Title">2. Choose your place</strong>
+              <span data-i18n="demoStep2Body">Town, suburb, or pin your spot so the search focuses near you.</span>
+            </li>
+            <li data-step="2">
+              <strong data-i18n="demoStep3Title">3. Find the corridor</strong>
+              <span data-i18n="demoStep3Body">NakoLive suggests a route. Keep it, or pick another from the list.</span>
+            </li>
+            <li data-step="3">
+              <strong data-i18n="demoStep4Title">4. See what’s nearby</strong>
+              <span data-i18n="demoStep4Body">The map shows taxis, kombis, or buses waiting along the corridor.</span>
+            </li>
+          </ol>
+          <div class="demo-controls">
+            <button type="button" class="demo-nav" id="demo-prev" aria-label="Previous slide">‹</button>
+            <div class="demo-dots" id="demo-dots" role="tablist" aria-label="Slides"></div>
+            <button type="button" class="demo-nav" id="demo-next" aria-label="Next slide">›</button>
+            <span class="demo-auto" aria-hidden="true" data-i18n="demoAuto">Playing</span>
+          </div>
+        </div>
+
+        <div class="demo-stage reveal" aria-live="polite">
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen" id="demo-screen">
+              <!-- Slide 0: pick transport -->
+              <article class="demo-slide is-active" data-slide="0">
+                <header class="demo-app-top">
+                  <span class="demo-brand">NakoLive</span>
+                  <span class="demo-lang">EN</span>
+                </header>
+                <h3 class="demo-app-title" data-i18n="appTitle">Where to?</h3>
+                <p class="demo-app-lede" data-i18n="demoSlide1Hint">Pick taxi, kombi, or bus</p>
+                <div class="demo-type-grid">
+                  <div class="demo-type is-on">
+                    <img src="./assets/vehicles/taxi-mark.png?v=4" alt="" width="88" height="58">
+                    <strong data-i18n="taxi">Taxi</strong>
+                    <span class="demo-tap" aria-hidden="true"></span>
+                  </div>
+                  <div class="demo-type">
+                    <img src="./assets/vehicles/kombi-mark.png?v=4" alt="" width="88" height="58">
+                    <strong data-i18n="kombi">Kombi</strong>
+                  </div>
+                  <div class="demo-type">
+                    <img src="./assets/vehicles/bus-mark.png?v=4" alt="" width="88" height="58">
+                    <strong data-i18n="bus">Bus</strong>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 1: place -->
+              <article class="demo-slide" data-slide="1">
+                <header class="demo-app-top">
+                  <span class="demo-brand">NakoLive</span>
+                  <span class="demo-lang">EN</span>
+                </header>
+                <h3 class="demo-app-title" data-i18n="stepPlace">Town or place</h3>
+                <div class="demo-field">
+                  <span class="demo-pin">📍</span>
+                  <span class="demo-typed"><span data-i18n="demoCity">Gaborone</span><i class="demo-caret"></i></span>
+                </div>
+                <div class="demo-chips">
+                  <span class="is-on">Gaborone</span>
+                  <span>Francistown</span>
+                  <span>Maun</span>
+                </div>
+                <div class="demo-zones">
+                  <div class="demo-zone is-on"><strong data-i18n="allSuburbs">All areas</strong><span>Gaborone</span></div>
+                  <div class="demo-zone"><strong>Central / CBD</strong><span>Main Mall</span></div>
+                </div>
+                <button class="demo-cta" type="button" tabindex="-1" data-i18n="useLocation">Use my location</button>
+              </article>
+
+              <!-- Slide 2: route -->
+              <article class="demo-slide" data-slide="2">
+                <header class="demo-app-top">
+                  <span class="demo-brand">NakoLive</span>
+                  <span class="demo-lang">EN</span>
+                </header>
+                <h3 class="demo-app-title" data-i18n="stepRoute">Route</h3>
+                <div class="demo-recommend">
+                  <p data-i18n="demoRecommend">Broadhurst is closest — about 1.2 km away.</p>
+                  <span data-i18n="useRoute">Use this route</span>
+                </div>
+                <div class="demo-select" data-i18n="demoRouteName">Broadhurst &amp; Extension</div>
+                <button class="demo-cta demo-cta-main" type="button" tabindex="-1" data-i18n="findTransport">Find transport</button>
+                <div class="demo-pulse" aria-hidden="true"></div>
+              </article>
+
+              <!-- Slide 3: map -->
+              <article class="demo-slide demo-map-slide" data-slide="3">
+                <div class="demo-map">
+                  <div class="demo-roads" aria-hidden="true"></div>
+                  <div class="demo-route-line" aria-hidden="true"></div>
+                  <img class="demo-car c1" src="./assets/vehicles/taxi-mark.png?v=4" alt="">
+                  <img class="demo-car c2" src="./assets/vehicles/taxi-mark.png?v=4" alt="">
+                  <img class="demo-car c3" src="./assets/vehicles/taxi-mark.png?v=4" alt="">
+                  <div class="demo-map-bar">
+                    <span data-i18n="back">Back</span>
+                    <strong data-i18n="demoRouteName">Broadhurst &amp; Extension</strong>
+                  </div>
+                  <div class="demo-sheet-card">
+                    <div class="demo-sheet-handle"></div>
+                    <p class="demo-sheet-kicker" data-i18n="demoNearby">4 nearby</p>
+                    <strong data-i18n="demoRouteName">Broadhurst &amp; Extension</strong>
+                    <div class="demo-vehicle-row is-on">
+                      <span>Taxi · B 446 CHY</span>
+                      <em data-i18n="statusNearby">Nearby</em>
+                      <span class="demo-tap demo-tap-row" aria-hidden="true"></span>
+                    </div>
+                    <div class="demo-vehicle-row">
+                      <span>Taxi · B 265 DDR</span>
+                      <em data-i18n="statusOnWay">On the way</em>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <p class="demo-caption" id="demo-caption" data-i18n="demoStep1Body">Taxi, kombi, or bus — each card shows the real vehicle art.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band process-band" id="process">
+      <div class="shell">
+        <p class="band-kicker reveal" data-i18n="processKicker">How a trip works</p>
+        <h2 class="reveal" data-i18n="processTitle">From open to board — the NakoLive loop.</h2>
+        <p class="lead reveal" data-i18n="processLead">Short process clips of what the phone does while you still catch the ride the way Botswana already does.</p>
+        <div class="process-reel reveal is-inview" id="process-reel" aria-label="NakoLive process animations">
+          <article class="process-card is-active" data-process="0">
+            <div class="process-stage stage-pick" aria-hidden="true">
+              <div class="process-phone">
+                <div class="process-bar"><span></span><span></span></div>
+                <div class="process-tiles">
+                  <div class="ptile is-lit">
+                    <img src="./assets/vehicles/taxi-mark.png?v=4" alt="" width="64" height="42">
+                    <em data-i18n="taxi">Taxi</em>
+                    <span class="process-finger" aria-hidden="true"></span>
+                  </div>
+                  <div class="ptile"><img src="./assets/vehicles/kombi-mark.png?v=4" alt="" width="64" height="42"><em data-i18n="kombi">Kombi</em></div>
+                  <div class="ptile"><img src="./assets/vehicles/bus-mark.png?v=4" alt="" width="64" height="42"><em data-i18n="bus">Bus</em></div>
+                </div>
+              </div>
+            </div>
+            <strong data-i18n="process1Title">Choose the ride</strong>
+            <p data-i18n="process1Body">Open NakoLive and tap taxi, kombi, or bus — the art matches what you’ll board.</p>
+          </article>
+          <article class="process-card" data-process="1">
+            <div class="process-stage stage-pin" aria-hidden="true">
+              <div class="process-map-mini">
+                <div class="process-grid"></div>
+                <div class="process-pin-drop"></div>
+                <div class="process-radar"></div>
+              </div>
+            </div>
+            <strong data-i18n="process2Title">Set your place</strong>
+            <p data-i18n="process2Body">Pin the street or pick a suburb so search stays near you.</p>
+          </article>
+          <article class="process-card" data-process="2">
+            <div class="process-stage stage-match" aria-hidden="true">
+              <div class="process-match-track" aria-hidden="true">
+                <div class="process-match-line"></div>
+                <div class="process-spark"></div>
+              </div>
+              <div class="process-you">You</div>
+              <div class="process-rank">Rank</div>
+            </div>
+            <strong data-i18n="process3Title">Match a corridor</strong>
+            <p data-i18n="process3Body">NakoLive draws the nearby route. Keep it, or pick another from the list.</p>
+          </article>
+          <article class="process-card" data-process="3">
+            <div class="process-stage stage-board" aria-hidden="true">
+              <div class="process-path" aria-hidden="true"></div>
+              <div class="process-walker" aria-hidden="true"></div>
+              <div class="process-stand" aria-hidden="true">
+                <img class="process-waiting" src="./assets/vehicles/taxi-mark.png?v=4" alt="" width="96" height="64">
+                <span class="process-halo"></span>
+              </div>
+              <div class="process-board-label" data-i18n="processBoardCue">Walk up &amp; board</div>
+            </div>
+            <strong data-i18n="process4Title">See what’s waiting</strong>
+            <p data-i18n="process4Body">Vehicles show where drivers usually stand. You walk over and board yourself.</p>
+          </article>
+          <article class="process-card" data-process="4">
+            <div class="process-stage stage-sync" aria-hidden="true">
+              <div class="process-phone thin">
+                <div class="process-offline">
+                  <span class="pulse-ring"></span>
+                  <strong data-i18n="processOfflineCue">Saved routes</strong>
+                  <em data-i18n="processOfflineSub">work without signal</em>
+                </div>
+              </div>
+            </div>
+            <strong data-i18n="process5Title">Works when signal drops</strong>
+            <p data-i18n="process5Body">Routes stay on the phone. When you’re back online, NakoLive syncs quietly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark road-tree-band" id="roadmap">
+      <div class="shell road-tree-shell">
+        <div class="road-tree-intro">
+          <p class="band-kicker reveal" data-i18n="network">The network</p>
+          <h2 class="reveal" data-i18n="roadTitle">Built for ranks. Growing with the association.</h2>
+          <p class="lead reveal" data-i18n="roadLead">Nine pieces of the full NakoLive network. Scroll to watch each branch open left to right.</p>
+        </div>
+        <div class="road-tree" id="road-tree">
+          <div class="road-trunk" aria-hidden="true">
+            <div class="road-trunk-fill" id="road-trunk-fill"></div>
+          </div>
+          <ol class="road-tree-list">
+            <li class="road-node side-left" data-step="0">
+              <span class="road-branch" aria-hidden="true"></span>
+              <article class="road-card">
+                <span class="n">1</span>
+                <h3 data-i18n="road1">Auth + roles</h3>
+                <p data-i18n="road1Body">Passenger, driver, fleet owner, and association each get their own door.</p>
+              </article>
+            </li>
+            <li class="road-node side-right" data-step="1">
+              <span class="road-branch" aria-hidden="true"></span>
+              <article class="road-card">
+                <span class="n">2</span>
+                <h3 data-i18n="road2">Drivers + vehicles</h3>
+                <p data-i18n="road2Body">Register drivers and keep vehicle details where the rank can see them.</p>
+              </article>
+            </li>
+            <li class="road-node side-left" data-step="2">
+              <span class="road-branch" aria-hidden="true"></span>
+              <article class="road-card">
+                <span class="n">3</span>
+                <h3 data-i18n="road3">Taxi ranks</h3>
+                <p data-i18n="road3Body">Digitise the ranks so people know what is waiting before they walk over.</p>
+              </article>
+            </li>
+            <li class="road-node side-right" data-step="3">
+              <span class="road-branch" aria-hidden="true"></span>
+              <article class="road-card">
+                <span class="n">4</span>
+                <h3 data-i18n="road4">Online GPS</h3>
+                <p data-i18n="road4Body">Live vehicle location and status once the trackers are fitted.</p>
+              </article>
+            </li>
+            <li class="road-node side-left" data-step="4">
+              <span class="road-branch" aria-hidden="true"></span>
+              <article class="road-card">
+                <span class="n">5</span>
+                <h3 data-i18n="road5">Rank check-in</h3>
+                <p data-i18n="road5Body">Drivers check in and out at the rank with QR or location.</p>
+              </article>
+            </li>
+            <li class="road-node side-right" data-step="5">
+              <span class="road-branch" aria-hidden="true"></span>
+              <article class="road-card">
+                <span class="n">6</span>
+                <h3 data-i18n="road6">Passenger discovery</h3>
+                <p data-i18n="road6Body">Find nearby ranks and available taxis without calling around.</p>
+              </article>
+            </li>
+            <li class="road-node side-left" data-step="6">
+              <span class="road-branch" aria-hidden="true"></span>
+              <article class="road-card">
+                <span class="n">7</span>
+                <h3 data-i18n="road7">QR verification</h3>
+                <p data-i18n="road7Body">Scan a vehicle and confirm it belongs on the platform.</p>
+              </article>
+            </li>
+            <li class="road-node side-right" data-step="7">
+              <span class="road-branch" aria-hidden="true"></span>
+              <article class="road-card">
+                <span class="n">8</span>
+                <h3 data-i18n="road8">Owner dashboard</h3>
+                <p data-i18n="road8Body">Fleet owners watch performance without standing at the rank all day.</p>
+              </article>
+            </li>
+            <li class="road-node side-left" data-step="8">
+              <span class="road-branch" aria-hidden="true"></span>
+              <article class="road-card">
+                <span class="n">9</span>
+                <h3 data-i18n="road9">Association tools</h3>
+                <p data-i18n="road9Body">Monitor ranks, drivers, routes, and compliance from one place.</p>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="band sky" id="install-help">
+      <div class="shell">
+        <p class="band-kicker reveal" data-i18n="onPhone">On your phone</p>
+        <h2 class="reveal" data-i18n="installTitle">The finder lives on phones and tablets.</h2>
+        <p class="lead reveal" data-i18n="installLead">Laptops and desktops stay on this information site. Open NakoLive on a phone or tablet to install the app and search routes.</p>
+        <div class="install-panel">
+          <div class="install-steps reveal">
+            <ol>
+              <li>
+                <span class="n">1</span>
+                <div>
+                  <strong data-i18n="androidTitle">Android phone or tablet</strong>
+                  <p data-i18n="androidBody">Open this site in Chrome, tap Download the app, confirm Install, then open NakoLive from the icon.</p>
+                </div>
+              </li>
+              <li>
+                <span class="n">2</span>
+                <div>
+                  <strong data-i18n="iosTitle">iPhone or iPad</strong>
+                  <p data-i18n="iosBody">Tap Share, then Add to Home Screen, then open the NakoLive icon.</p>
+                </div>
+              </li>
+              <li>
+                <span class="n">3</span>
+                <div>
+                  <strong data-i18n="offlineTitle">Use it offline</strong>
+                  <p data-i18n="offlineBody">Saved routes stay on the device. When you’re back online, NakoLive syncs quietly.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <aside class="install-note reveal">
+            <h3 data-i18n="computerTitle">On a computer?</h3>
+            <p data-i18n="computerBody">You’re in the right place to learn about NakoLive. Grab your phone, open this same link, and install from there when you want the route finder.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-foot">
+    <div class="site-foot-inner">
+      <div class="site-foot-grid">
+        <div class="site-foot-brand-block">
+          <div class="site-foot-brand">
+            <img src="./assets/icons/nako-logo.png?v=10" width="72" height="54" alt="">
+            <div>
+              <strong>NakoLive</strong>
+              <span data-i18n="brandSub">Transport network</span>
+            </div>
+          </div>
+          <p>Helping passengers find approved taxis, kombis and buses across Botswana.</p>
+        </div>
+
+        <nav class="site-foot-column" aria-labelledby="footer-company-heading">
+          <h2 id="footer-company-heading">Company</h2>
+          <a class="site-foot-item" href="https://investate.co.bw/" rel="noopener noreferrer" target="_blank">
+            <span>Company website</span>
+            <strong>investate.co.bw</strong>
+          </a>
+        </nav>
+
+        <div class="site-foot-column" aria-labelledby="footer-contact-heading">
+          <h2 id="footer-contact-heading">Contact</h2>
+          <a class="site-foot-item" href="mailto:Info@investate.co.bw">
+            <span>Email</span>
+            <strong>Info@investate.co.bw</strong>
+          </a>
+          <div class="site-foot-phone-row">
+            <a class="site-foot-item" href="tel:+26774043040">
+              <span>Primary telephone</span>
+              <strong>+267 74043040</strong>
+            </a>
+            <a class="site-foot-item" href="tel:+2677535055">
+              <span>Alternate telephone</span>
+              <strong>+267 75 350 55</strong>
+            </a>
+          </div>
+        </div>
+
+        <nav class="site-foot-column" aria-labelledby="footer-legal-heading">
+          <h2 id="footer-legal-heading">Legal</h2>
+          <a class="site-foot-item" href="./privacy/">
+            <span>Policy</span>
+            <strong>Privacy &amp; data protection</strong>
+          </a>
+        </nav>
+      </div>
+
+      <div class="site-foot-bottom">
+        <p data-i18n="copyright">© 2026 NakoLive. All rights reserved.</p>
+        <p>Designed and developed by <a href="https://futurifydesigns.com" rel="noopener noreferrer" target="_blank">Futurify Designs</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./vendor/supabase.js"></script>
+  <script src="./vendor/gsap.min.js"></script>
+  <script src="./vendor/ScrollTrigger.min.js"></script>
+  <script type="module" src="./src/js/home.js?v=16"></script>
+  <script type="module" src="./src/js/landing.js?v=14"></script>
+</body>
+</html>
